@@ -1,0 +1,71 @@
+.info {
+  background-color: #36559e;
+  padding: 40px 0;
+  overflow: hidden;
+  position: relative;
+
+  &::after {
+    content: "";
+    position: absolute;
+    top: 100%;
+    right: -120px;
+    width: 328px;
+    height: 328px;
+    aspect-ratio: 1/1;
+    transform: rotate(-45deg) translate(50%, -50%);
+    background: #3577DB;
+    opacity: 10%;
+    border-radius: 12px;
+  }
+
+.boshki {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+  
+  .murojat {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+   
+ &::after {
+    content: "";
+    position: absolute;
+    top: 100%;
+    left: -135px;
+    width: 328px;
+    height: 328px;
+    aspect-ratio: 1/1;
+    transform: rotate(-45deg) translate(50%, -50%);
+    background: #3577DB;
+    opacity: 10%;
+    border-radius: 12px;
+  }
+
+    h2 {
+      font-size: 32px;
+      font-weight: 700;
+      color: #ffffff;
+    }
+    p {
+      font-size: 16px;
+      font-weight: 400;
+      color: #ffffff;
+    }
+    button {
+      width: 180px;
+      background-color: #3577db;
+      border-radius: 12px;
+      border: none;
+      color: #ffffff;
+      font-size: 17px;
+      font-weight: 500;
+      padding: 6px;
+      transition: 0.5s;
+      &:hover {
+        background-color: #1f4c90;
+      }
+    }
+  }
+}

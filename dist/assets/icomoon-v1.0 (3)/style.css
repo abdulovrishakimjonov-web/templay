@@ -1,0 +1,91 @@
+@font-face {
+  font-family: 'icomoon';
+  src:  url('fonts/icomoon.eot?iu2g7m');
+  src:  url('fonts/icomoon.eot?iu2g7m#iefix') format('embedded-opentype'),
+    url('fonts/icomoon.ttf?iu2g7m') format('truetype'),
+    url('fonts/icomoon.woff?iu2g7m') format('woff'),
+    url('fonts/icomoon.svg?iu2g7m#icomoon') format('svg');
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+[class^="i-"], [class*=" i-"] {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: 'icomoon' !important;
+  speak: never;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.i-arrow:before {
+  content: "\e900";
+}
+.i-birinchi:before {
+  content: "\e901";
+}
+.i-dropdown:before {
+  content: "\e902";
+}
+.i-eye:before {
+  content: "\e903";
+}
+.i-facebook:before {
+  content: "\e904";
+}
+.i-hujat:before {
+  content: "\e905";
+}
+.i-ikkimchi:before {
+  content: "\e906";
+}
+.i-insta:before {
+  content: "\e907";
+  font-size: 18px;
+}
+.i-kok:before {
+  content: "\e908";
+}
+.i-phone:before {
+  content: "\e909";
+}
+.i-pochta:before {
+  content: "\e90a";
+  font-size: 15px;
+}
+.i-search:before {
+  content: "\e90b";
+}
+.i-small:before {
+  content: "\e90c";
+}
+.i-soat:before {
+  content: "\e90d";
+}
+.i-suratlar:before {
+  content: "\e90e";
+  color: white;
+}
+.i-telegram:before {
+  content: "\e90f";
+}
+.i-telphon:before {
+  content: "\e910";
+  font-size: 20px;
+}
+.i-vaqt:before {
+  content: "\e911";
+}
+.i-vidyolarga:before {
+  content: "\e912";
+}
+.i-yutube:before {
+  content: "\e913";
+}

@@ -1,0 +1,17 @@
+ .button {
+     gap: 10px;
+     padding: .75rem 1rem;
+     height: 48px;
+     border: none;
+     outline: none;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     cursor: pointer;
+     border-radius: 12px;
+     border: 1px solid #587D72;
+
+     i {
+         font-size: 20px;
+     }
+ }

@@ -1,0 +1,144 @@
+.news-small-section {
+  margin-top: 30px;
+  margin-bottom: 100px;
+}
+
+i {
+  color: #3577DB;
+  font-size: 20px;
+}
+.news-small-grid {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.flex-cart {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+.skrol {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 16px;
+}
+
+.skrol2 {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.popular {
+  font-size: 32px;
+  color: #081E3A;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.btn-skrol {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  button {
+    width: 42px;
+    aspect-ratio: 1/1;
+    border-radius: 10px;
+    background-color: white;
+    transition: 0.5s;
+    border: none;
+    &:hover {
+      background-color: #aeb8c9;
+    }
+  }
+}
+
+.flex-cart2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+.news-small-card {
+  width: 318px;
+  background: #ffffff;
+  border-radius: 14px;
+  overflow: hidden;
+  padding-bottom: 16px;
+
+  .card-thumb {
+    position: relative;
+    height: 180px;
+    overflow: hidden;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .thumb-icon {
+      position: absolute;
+      top: 15px;
+      left: 12px;
+      border-radius: 8px;
+    }
+
+    .i-suratlar {
+      background-color: #3577DB;
+      padding: 8px;
+      border-radius: 8px;
+    }
+
+    .i-vidyolarga {
+      background-color: #EB3338;
+      padding: 8px;
+      border-radius: 8px;
+      color: #ffffff;
+    }
+  }
+
+  .card-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: #0b2540;
+    padding: 12px 14px 0;
+    line-height: 1.4;
+    min-height: 48px;
+    margin-bottom: 20px;
+
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .card-meta {
+    padding: 10px 14px 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    div {
+      font-size: 14px;
+      font-weight: 400;
+      color: #aeb8c9;
+    }
+    .meta-item {
+      font-size: 17px;
+      display: flex;
+      font-weight: 400;
+      gap: 6px;
+      align-items: center;
+      color: #3d4b5d;
+    }
+  }
+}
+
+
+
+

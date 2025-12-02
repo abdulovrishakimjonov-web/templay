@@ -1,0 +1,44 @@
+.carousel {
+  margin: 0 auto;
+  padding: 20px 0;
+  max-width: 100%;
+  overflow: hidden;
+  display: flex;
+  margin-bottom: 40px;
+}
+
+.Headline {
+  color: #081E3A;
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 10px
+}
+
+.card {
+  padding: 12px;
+  color: #3d4b5d;
+  border-radius: 12px;
+  border: none;
+  font-weight: 400;
+  font-size: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  background-color: #e2e8f2;
+  img {
+    padding: 0 60px;
+    align-self: 1/1;
+  }
+}
+
+.carousel {
+  > * {
+    flex: 0 0 100%;
+  }
+}
+
+.group {
+  display: flex;
+  gap: 20px;
+}

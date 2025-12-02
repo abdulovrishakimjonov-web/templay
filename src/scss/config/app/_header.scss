@@ -1,0 +1,20 @@
+// ====================================
+// Header Component
+// ====================================
+
+.header {
+    color: var(--black);
+    background: #ffffffff;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 99;
+    width: 100%;
+    transition: all 0.1s ease;
+    border-bottom: 1px solid #F2F4F7;
+
+
+    .container {
+        padding:14px;
+    }
+}

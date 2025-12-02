@@ -1,0 +1,73 @@
+.pagination {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    width: 100%;
+    padding: 16px;
+    max-width: 100%;
+
+    li {
+
+        a,
+        button {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-width: 48px;
+            height: 48px;
+            background: #E7EFF3;
+            border-radius: 12px;
+            transition: all 0.2s ease;
+            border: 0;
+
+            i {
+                font-size: 20px;
+                color: var(--secondary);
+            }
+
+            @include devices(sm) {
+                min-width: 40px;
+                height: 40px;
+            }
+
+            &:hover {
+                background: var(--secondary);
+                color: var(--white);
+
+                i {
+                    color: #fff;
+                }
+            }
+
+            &.active {
+                background: var(--primary);
+                color: var(--white);
+            }
+        }
+    }
+
+    &-inner {
+        display: flex;
+        flex-direction: row;
+        gap: 4px;
+
+        a,
+        button {
+            background: #E7EFF3;
+            transition: all 0.2s ease;
+
+            &.active {
+                background: var(--primary);
+                color: var(--white);
+            }
+
+            &:hover {
+                background: var(--secondary);
+                color: var(--white);
+
+            }
+        }
+    }
+}

@@ -1,107 +1,452 @@
+$color-primary: #36559e;
+$color-accent: #3577db;
+$color-text-dark: #081e3a;
+$color-white: #ffffff;
+$color-divider: #ffffff85;
+$color-hover: darkcyan;
+
+$breakpoint-mobile: 640px;
+$breakpoint-tablet: 768px;
+$breakpoint-laptop: 992px;
+$breakpoint-desktop: 1200px;
+
+@mixin respond-to($breakpoint) {
+  @media (max-width: $breakpoint) {
+    @content;
+  }
+}
+
 a {
   text-decoration: none;
-  color: #ffffff;
+  color: inherit;
 }
 
 .header {
-  position:fixed;
+  position: fixed;
   top: 0;
   left: 0;
-  z-index: 99;
+  z-index: 999;
+  width: 100%;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
 
-  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.1);
-  i {
-    color: #ffffff;
+  .container {
+    max-width: 1395px;
+    margin: 0 auto;
+    padding: 0 20px;
+
+    @include respond-to($breakpoint-tablet) {
+      padding: 0 16px;
+    }
+
+    @include respond-to($breakpoint-mobile) {
+      padding: 0 12px;
+    }
   }
 
-  .icons {
+  &__top {
+    background-color: $color-primary;
+    padding: 8px 0;
+
+    @include respond-to($breakpoint-laptop) {
+      padding: 6px 0;
+    }
+
+    @include respond-to($breakpoint-tablet) {
+      display: none;
+    }
+  }
+
+  &__top-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    @include respond-to($breakpoint-laptop) {
+      gap: 16px;
+    }
+  }
+
+  &__left,
+  &__right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    @include respond-to($breakpoint-laptop) {
+      gap: 16px;
+    }
+  }
+
+  &__contacts {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+
+    @include respond-to($breakpoint-laptop) {
+      gap: 20px;
+    }
+  }
+
+  &__contact-link {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 16px;
+    color: $color-white;
+    transition: color 0.3s ease;
+
+    @include respond-to($breakpoint-laptop) {
+      font-size: 14px;
+      gap: 5px;
+    }
+
+    i {
+      color: $color-white;
+    }
+
+    &:hover {
+      color: $color-hover;
+    }
+  }
+
+  &__accessibility {
     display: flex;
     align-items: center;
     gap: 12px;
-  }
 
-  .tayoq {
-    width: 0;
-    border: 1px solid #ffffff85;
-    height: 20px;
-  }
-
-  .header-flex {
-    background-color: #36559e;
-    .flex-col {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
+    @include respond-to($breakpoint-laptop) {
+      gap: 8px;
     }
   }
 
-  .main {
+  &__accessibility-btn {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+    transition: transform 0.2s ease;
+
+    i {
+      color: $color-white;
+      font-size: 18px;
+    }
+
+    &:hover {
+      transform: scale(1.1);
+    }
+  }
+
+  &__divider {
+    width: 1px;
+    height: 20px;
+    background-color: $color-divider;
+    flex-shrink: 0;
+
+    @include respond-to($breakpoint-laptop) {
+      height: 16px;
+    }
+  }
+
+  &__lang {
+    position: relative;
+  }
+
+  &__lang-btn {
     display: flex;
     align-items: center;
+    gap: 6px;
+    color: $color-white;
+    background: transparent;
+    border: none;
+    cursor: pointer;
     font-size: 16px;
-    color: #ffffff;
-    gap: 20px;
-    .pochta {
-      display: flex;
-      align-items: center;
-      gap: 32px;
+    transition: opacity 0.2s ease;
+
+    @include respond-to($breakpoint-laptop) {
+      font-size: 14px;
+      gap: 4px;
     }
-    a p {
-      display: flex;
-      align-items: center;
-      font-size: 16px;
-      font-weight: 400;
+
+    img {
+      width: 20px;
+      height: 20px;
+
+      @include respond-to($breakpoint-laptop) {
+        width: 18px;
+        height: 18px;
+      }
+    }
+
+    i {
+      color: $color-white;
+    }
+
+    &:hover {
+      opacity: 0.8;
+    }
+  }
+
+  &__socials {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    @include respond-to($breakpoint-laptop) {
       gap: 6px;
-      transition: 0.5s;
-      &:hover {
-        color: darkcyan;
+    }
+
+    i {
+      color: $color-white;
+      font-size: 18px;
+
+      @include respond-to($breakpoint-laptop) {
+        font-size: 16px;
       }
     }
   }
 
-  .left {
-    display: flex;
-    align-items: center;
-    gap: 20px;
-    color: #ffffff;
-    object-fit: cover;
-    .htps {
-      display: flex;
-      align-items: center;
-      gap: 10px;
+
+
+  &__search-btn {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+    transition: transform 0.2s ease;
+
+    i {
+      color: $color-white;
+      font-size: 18px;
     }
-    p {
-      display: flex;
-      align-items: center;
-      gap: 2px;
-    }
-    a i {
-      width: 20px;
+
+    &:hover {
+      transform: scale(1.1);
     }
   }
 
-  .rait {
+  &__bottom {
+    background-color: $color-white;
+    padding: 12px 0;
+
+    @include respond-to($breakpoint-tablet) {
+      padding: 10px 0;
+    }
+  }
+
+  &__bottom-content {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background-color: #ffffff;
-    div {
+    gap: 20px;
+  }
+
+  &__logo {
+    flex-shrink: 0;
+
+    a {
+      display: block;
+    }
+
+    img {
+      display: block;
+      height: 50px;
+      width: auto;
+
+      @include respond-to($breakpoint-tablet) {
+        height: 40px;
+      }
+
+      @include respond-to($breakpoint-mobile) {
+        height: 35px;
+      }
+    }
+  }
+
+  &__nav {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    @include respond-to($breakpoint-laptop) {
+      gap: 12px;
+    }
+
+    @include respond-to($breakpoint-tablet) {
+      display: none; 
+    }
+  }
+
+  &__nav-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 17px;
+    font-weight: 500;
+    color: $color-text-dark;
+    cursor: pointer;
+    background: transparent;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+
+    @include respond-to($breakpoint-laptop) {
+      font-size: 15px;
+      padding: 6px 10px;
+      gap: 4px;
+    }
+
+    i {
+      color: $color-accent;
+      font-size: 20px;
+
+      @include respond-to($breakpoint-laptop) {
+        font-size: 12px;
+      }
+    }
+
+    &:hover {
+      background-color: rgba($color-primary, 0.05);
+    }
+
+    &:active {
+      transform: scale(0.98);
+    }
+  }
+
+  &__menu-toggle {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+
+    @include respond-to($breakpoint-tablet) {
       display: flex;
-      align-items: center;
-      gap: 15px;
-      p {
-        display: flex;
-        align-items: center;
-        gap: 2px;
-        font-size: 17px;
-        font-weight: 500;
-        color: #081e3a;
-        cursor: pointer;
-        i {
-          color: #3577DB;
-        }
+    }
+
+    span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background-color: $color-text-dark;
+      transition: all 0.3s ease;
+      border-radius: 2px;
+
+      @include respond-to($breakpoint-mobile) {
+        width: 22px;
+      }
+    }
+
+    &:hover span {
+      background-color: $color-primary;
+    }
+
+    &.active {
+      span:nth-child(1) {
+        transform: rotate(45deg) translate(6px, 6px);
+      }
+
+      span:nth-child(2) {
+        opacity: 0;
+      }
+
+      span:nth-child(3) {
+        transform: rotate(-45deg) translate(6px, -6px);
       }
     }
   }
 }
 
+.mobile-menu {
+  display: none;
+  position: fixed;
+  top: 70px; 
+  left: 0;
+  width: 100%;
+  background-color: $color-white;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  z-index: 998;
+  max-height: calc(100vh - 70px);
+  overflow-y: auto;
+
+  @include respond-to($breakpoint-tablet) {
+    &.active {
+      display: block;
+    }
+  }
+
+  &__content {
+    padding: 20px;
+
+    @include respond-to($breakpoint-mobile) {
+      padding: 16px;
+    }
+  }
+
+  &__nav {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  &__nav-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 16px;
+    font-size: 16px;
+    font-weight: 500;
+    color: $color-text-dark;
+    background: transparent;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+
+    i {
+      color: $color-accent;
+    }
+
+    &:hover {
+      background-color: rgba($color-primary, 0.05);
+    }
+  }
+
+  &__divider {
+    height: 1px;
+    background-color: rgba($color-text-dark, 0.1);
+    margin: 16px 0;
+  }
+
+  &__socials {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    padding: 16px 0;
+  }
+
+  &__social-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background-color: $color-primary;
+    border-radius: 50%;
+    transition: transform 0.2s ease;
+
+    i {
+      color: $color-white;
+      font-size: 18px;
+    }
+
+    &:hover {
+      transform: scale(1.1);
+    }
+  }
+}

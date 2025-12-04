@@ -1,123 +1,421 @@
-.footer {
-  padding: 30px 0;
-  background-color: #081e3a;
+// Variables
+$color-primary: #36559e;
+$color-accent: #3577db;
+$color-text-light: #ffffff;
+$color-bg-footer: #081e3a;
+$color-divider: rgba(255, 255, 255, 0.2);
 
-i {
-  color: red;
+$breakpoint-mobile: 640px;
+$breakpoint-tablet: 768px;
+$breakpoint-laptop: 992px;
+$breakpoint-desktop: 1200px;
+
+@mixin respond-to($breakpoint) {
+  @media (max-width: $breakpoint) {
+    @content;
+  }
 }
 
-  .main {
+.footer {
+  padding: 60px 0 30px;
+  background-color: $color-bg-footer;
+
+  @include respond-to($breakpoint-tablet) {
+    padding: 40px 0 24px;
+  }
+
+  @include respond-to($breakpoint-mobile) {
+    padding: 30px 0 20px;
+  }
+
+  .container {
+    max-width: 1395px;
+    margin: 0 auto;
+    padding: 0 20px;
+
+    @include respond-to($breakpoint-tablet) {
+      padding: 0 16px;
+    }
+
+    @include respond-to($breakpoint-mobile) {
+      padding: 0 12px;
+    }
+  }
+
+  i {
+    color:#EB3338;
+  }
+
+  &__main {
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     justify-content: space-between;
-    margin-bottom: 20px;
+    gap: 32px;
+    margin-bottom: 40px;
 
-    
-    .footer-logo {
-      display: flex;
-      flex-direction: column;
-        img {
-        margin-bottom: 20px;
-        width: 290px;
-      }
-      p {
-        color: #ffffff;
-        font-size: 16px;
-        font-weight: 400;
-        opacity: 80%;
-      }
-    }
-    .footer-contacts {
-      position: relative;
-      top: 10px;
-      .footer-phonr {
-        display: flex;
-        flex-direction: column;
-        margin-bottom: 24px;
-        
-        .email {
-          opacity: 80%;
-        }
-        p {
-          color: #ffffff;
-          display: flex;
-          align-items: center;
-          gap: 6px;
-        }
-      }
-      .footer-phonr-2 {
-        display: flex;
-        flex-direction: column;
-          .telifon {
-          opacity: 80%;
-        }
-        p {
-          color: #ffffff;
-          display: flex;
-          align-items: center;
-          gap: 5px;
-          margin-top: 5px;
-        }
-      }
+    @include respond-to($breakpoint-laptop) {
+      flex-wrap: wrap;
+      gap: 24px;
     }
 
-    .footer-dress {
-      display: flex;
+    @include respond-to($breakpoint-tablet) {
       flex-direction: column;
-      margin-bottom:24px;
-      gap: 6px;
-     .manzil {
-      opacity: 80%;
-      margin-top: 10px ;
-     }
-      p {
-        color: #ffffff;
-        font-size: 16px;
-        font-weight: 400;
-        display: flex;
-        gap: 5px;
-      }
+      margin-bottom: 32px;
     }
-    .footer-scial {
-      display: flex;
-      flex-direction: column;
-      .icon-flex {
-        display: flex;
-        align-items: center;
-        gap: 8px;
-        cursor: pointer;
+
+    @include respond-to($breakpoint-mobile) {
+      margin-bottom: 24px;
+      gap: 20px;
+    }
+  }
+
+  &__logo {
+    display: flex;
+    flex-direction: column;
+    max-width: 340px;
+
+    @include respond-to($breakpoint-laptop) {
+      flex: 1 1 100%;
+      max-width: 100%;
+      align-items: center;
+      text-align: center;
+    }
+
+    @include respond-to($breakpoint-tablet) {
+      align-items: flex-start;
+      text-align: left;
+    }
+
+    img {
+      margin-bottom: 20px;
+      width: 100%;
+      max-width: 290px;
+      height: auto;
+
+      @include respond-to($breakpoint-tablet) {
+        max-width: 280px;
+        margin-bottom: 16px;
       }
-      .ijtimoyiy {
-        opacity: 80%;
-      }
-      p {
-        color: #ffffff;
-        font-size: 16px;
-        font-weight: 300;
-        margin-bottom: 5px;
+
+      @include respond-to($breakpoint-mobile) {
+        max-width: 240px;
+        margin-bottom: 12px;
       }
     }
   }
 
-  .unline {
+  &__logo-text {
+    color: $color-text-light;
+    font-size: 16px;
+    font-weight: 400;
+    opacity: 0.8;
+    // margin: 0;
+    line-height: 1.6;
+
+    @include respond-to($breakpoint-tablet) {
+      font-size: 15px;
+    }
+
+    @include respond-to($breakpoint-mobile) {
+      font-size: 14px;
+      line-height: 1.7;
+    }
+
+    br {
+      @include respond-to($breakpoint-tablet) {
+        display: none;
+      }
+    }
+  }
+
+  &__contacts {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    position: relative;
+    top: 10px;
+
+    @include respond-to($breakpoint-laptop) {
+      flex: 1 1 calc(50% - 12px);
+      top: 0;
+    }
+
+    @include respond-to($breakpoint-tablet) {
+      flex: 1 1 100%;
+      gap: 20px;
+    }
+
+    @include respond-to($breakpoint-mobile) {
+      gap: 16px;
+    }
+  }
+
+  &__contact-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+
+    @include respond-to($breakpoint-mobile) {
+      gap: 5px;
+    }
+  }
+
+  &__contact-label {
+    color: $color-text-light;
+    font-size: 16px;
+    font-weight: 400;
+    opacity: 0.8;
+    margin: 0;
+
+    @include respond-to($breakpoint-tablet) {
+      font-size: 15px;
+    }
+
+    @include respond-to($breakpoint-mobile) {
+      font-size: 14px;
+    }
+  }
+
+  &__contact-link {
+    color: $color-text-light;
+    font-size: 16px;
+    font-weight: 400;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    text-decoration: none;
+    transition: opacity 0.3s ease;
+    margin-top: 5px;
+
+    @include respond-to($breakpoint-tablet) {
+      font-size: 15px;
+      gap: 5px;
+    }
+
+    @include respond-to($breakpoint-mobile) {
+      font-size: 14px;
+    }
+
+    &:hover {
+      opacity: 0.8;
+    }
+
+    i {
+      font-size: 16px;
+
+      @include respond-to($breakpoint-mobile) {
+        font-size: 14px;
+      }
+    }
+  }
+
+  &__info {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+
+    @include respond-to($breakpoint-laptop) {
+      flex: 1 1 calc(50% - 12px);
+    }
+
+    @include respond-to($breakpoint-tablet) {
+      flex: 1 1 100%;
+      gap: 20px;
+    }
+
+    @include respond-to($breakpoint-mobile) {
+      gap: 16px;
+    }
+  }
+
+  &__info-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+
+    @include respond-to($breakpoint-mobile) {
+      gap: 5px;
+    }
+  }
+
+  &__info-label {
+    color: $color-text-light;
+    font-size: 16px;
+    font-weight: 400;
+    opacity: 0.8;
+    margin: 10px 0 0 0;
+
+    @include respond-to($breakpoint-tablet) {
+      font-size: 15px;
+      margin-top: 0;
+    }
+
+    @include respond-to($breakpoint-mobile) {
+      font-size: 14px;
+    }
+  }
+
+  &__info-text {
+    color: $color-text-light;
+    font-size: 16px;
+    font-weight: 400;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin: 0;
+
+    @include respond-to($breakpoint-tablet) {
+      font-size: 15px;
+    }
+
+    @include respond-to($breakpoint-mobile) {
+      font-size: 14px;
+    }
+
+    i {
+      font-size: 16px;
+
+      @include respond-to($breakpoint-mobile) {
+        font-size: 14px;
+      }
+    }
+  }
+
+  &__socials {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 5px;
+
+    @include respond-to($breakpoint-mobile) {
+      gap: 6px;
+    }
+  }
+
+
+  &__map {
+    flex-shrink: 0;
+
+    @include respond-to($breakpoint-laptop) {
+      flex: 1 1 100%;
+    }
+  }
+
+  &__map-wrapper {
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 318px;
+
+    @include respond-to($breakpoint-laptop) {
+      max-width: 100%;
+    }
+
+    @include respond-to($breakpoint-tablet) {
+      border-radius: 10px;
+    }
+
+    @include respond-to($breakpoint-mobile) {
+      border-radius: 8px;
+    }
+
+    iframe {
+      width: 100%;
+      height: 124px;
+      border-radius: 12px;
+      border: 0;
+
+      @include respond-to($breakpoint-tablet) {
+        height: 200px;
+        border-radius: 10px;
+      }
+
+      @include respond-to($breakpoint-mobile) {
+        height: 180px;
+        border-radius: 8px;
+      }
+    }
+  }
+
+  &__divider {
+    margin-bottom: 15px;
+
+    @include respond-to($breakpoint-tablet) {
+      margin-bottom: 12px;
+    }
+
+    @include respond-to($breakpoint-mobile) {
+      margin-bottom: 10px;
+    }
+  }
+
+  &__divider-line {
     width: 100%;
     height: 1px;
-    background-color: #ffffff;
-    opacity: 20%;
-    margin-bottom: 15px;
+    background-color: $color-divider;
   }
-  .flex-footer {
+
+  &__bottom {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    opacity: 80%;
-    a {
-      display: flex;
-      align-items:center;
-      gap: 8px;
-      img {
-        width: 88px;
+    gap: 20px;
+
+    @include respond-to($breakpoint-tablet) {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 12px;
+    }
+  }
+
+  &__copyright {
+    color: $color-text-light;
+    font-size: 16px;
+    font-weight: 400;
+    opacity: 0.8;
+    margin: 0;
+
+    @include respond-to($breakpoint-tablet) {
+      font-size: 15px;
+    }
+
+    @include respond-to($breakpoint-mobile) {
+      font-size: 14px;
+    }
+  }
+
+  &__creator {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: $color-text-light;
+    font-size: 16px;
+    font-weight: 400;
+    opacity: 0.8;
+    text-decoration: none;
+    transition: opacity 0.3s ease;
+
+    @include respond-to($breakpoint-tablet) {
+      font-size: 15px;
+    }
+
+    @include respond-to($breakpoint-mobile) {
+      font-size: 14px;
+      gap: 6px;
+    }
+
+    img {
+      width: 88px;
+      height: auto;
+
+      @include respond-to($breakpoint-mobile) {
+        width: 75px;
       }
+    }
+
+    &:hover {
+      opacity: 1;
     }
   }
 }

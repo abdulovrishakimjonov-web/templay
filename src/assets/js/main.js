@@ -60,13 +60,16 @@ autoplayHoverPause: false;
 
 var owl = $(".owl-carousel");
 owl.owlCarousel({
-  items: 4,
+  items: 6,
   loop: true,
   margin: 16,
   autoplay: true,
-  autoplayTimeout: 5000,
+  autoplayTimeout: 3000,
   autoplayHoverPause: true,
   responsive: {
+    1600: {
+      item: 6,
+    },
     1920: {
       items: 8,
     },

@@ -17,384 +17,461 @@
 <script src="./assets/libs/aos/main.min.js"></script>
 
 <title>template</title>
-    <link rel="stylesheet" href="./assets/icomoon-v1.0 (3)/style.css">
+    <link rel="stylesheet" href="./assets/icomoon-v1.0 (7)/style.css">
 </head>
 
 <body>
-    <link rel="stylesheet" href="./fonts/style.css">
+    <link rel="stylesheet" href="./assets/icomoon/fonts/style.css">
 
 <header class="header">
-    <div class="header-flex">
-    <div class="container">
-      <div class="flex-col">
-    <div class="main">
-      <div class="pochta">
-      <a href="https://uz.wikipedia.org/wiki/O%CA%BBzbekiston_boks_federatsiyasi"><i class="i-pochta"></i> box@federation.uz</p></a>
-      <a href="https://www.whatsapp.com/"><p><span class="i-telphon"></span>+998 71 120 45 45</p></a>
-      </div>
-      <div><div class="tayoq"></div></div>
-      <div class="icons">
-      <i class="i-i"></i>
-      <i class="i-eye"></i>
-      </div>
-    </div>
-    <div class="left">
-      <p><img src="../images/uzb.svg" alt="">O‘zbekcha <i class="i-arrow"></i></p>
-      <div class="tayoq"></div>
-      <div class="htps">
-        <a href="https://www.instagram.com/accounts/password/reset/"><i class="i-insta"></i></a>
-        <a href="https://web.telegram.org/a/"><i class="i-telegram"></i></a>
-        <a href="https://www.facebook.com/?locale=ru_RU"><i class="i-facebook"></i></a>
-        <a href="https://www.youtube.com/"><i class="i-yutube"></i></a>
-      </div>
-      <div class="tayoq"></div>
-      <i class="i-search"></i>
-    </div>
-    </div>
-    </div>
-  </div>
-  <div class="container">
-    <div class="rait">
-      <div>
-        <a href="https://uz.wikipedia.org/wiki/O%CA%BBzbekiston_boks_federatsiyasi"><img src="../images/logo.svg" alt=""></a>
-      </div>
-      <div>
-        <p>Boks Federatsiyasi <i class="i-dropdown"></i></p>
-        <p>Boks Federatsiyasi <i class="i-dropdown"></i></p>
-        <p>Boks Federatsiyasi <i class="i-dropdown"></i></p>
-        <p>Hujjatlar</p>
-        <p>Bog‘lanish</p>
-      </div>
-    </div>
-    </div>
-  </header>
+    <div class="header__top">
+        <div class="container">
+            <div class="header__top-content">
+                
+                <div class="header__left">
+                    <div class="header__contacts">
+                        <a href="mailto:box@federation.uz" class="header__contact-link">
+                            <i class="i-emel"></i>
+                            box@federation.uz
+                        </a>
 
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-  <link rel="stylesheet" href="./assets/icomoon/fonts/style.css">
+                        <a href="tel:+998711204545" class="header__contact-link">
+                            <i class="i-phone"></i>
+                            +998 71 120 45 45
+                        </a>
+                    </div>
 
+                    <div class="header__divider"></div>
+
+                    <div class="header__accessibility">
+                        <button class="header__accessibility-btn" aria-label="Telefoniya">
+                            <i class="i-teliphone"></i>
+                        </button>
+                        <button class="header__accessibility-btn" aria-label="Ko'rish rejimi">
+                            <i class="i-eye"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="header__right">
+                    <div class="header__lang">
+                        <button class="header__lang-btn">
+                            <img src="../images/uzb.svg" alt="O'zbekcha">
+                            <span>O'zbekcha</span>
+                            <i class="i-drobdawun"></i>
+                        </button>
+                    </div>
+
+                    <div class="header__divider"></div>
+
+                    <div class="header__socials">
+                        <a href="#" class="header__social-link" aria-label="Instagram">
+                            <i class="i-intagram"></i>
+                        </a>
+                        <a href="#" class="header__social-link" aria-label="Telegram">
+                            <i class="i-teligram"></i>
+                        </a>
+                        <a href="#" class="header__social-link" aria-label="Facebook">
+                            <i class="i-facebooke"></i>
+                        </a>
+                        <a href="#" class="header__social-link" aria-label="YouTube">
+                            <i class="i-yutube"></i>
+                        </a>
+                    </div>
+
+                    <div class="header__divider"></div>
+
+                    <button class="header__search-btn" aria-label="Qidiruv">
+                        <i class="i-search"></i>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="header__bottom">
+        <div class="container">
+            <div class="header__bottom-content">
+
+                <div class="header__logo">
+                    <a href="/">
+                        <img src="../images/logo.svg" alt="Boks Federatsiyasi Logo">
+                    </a>
+                </div>
+
+                <nav class="header__nav">
+                    <button class="header__nav-item">
+                        Boks Federatsiyasi 
+                        <i class="i-drobdawun"></i>
+                    </button>
+                    <button class="header__nav-item">
+                        Yangiliklar 
+                        <i class="i-drobdawun"></i>
+                    </button>
+                    <button class="header__nav-item">
+                        Tadbirlar 
+                        <i class="i-drobdawun"></i>
+                    </button>
+                    <a href="#" class="header__nav-item">Hujjatlar</a>
+                    <a href="#" class="header__nav-item">Bog'lanish</a>
+                </nav>
+
+                <button class="header__menu-toggle" aria-label="Menyu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+            </div>
+        </div>
+    </div>
+</header>
     
     
-    <section class="hero">
-  <div class="hero-main">
-    <img class="boks" src="./images/boks.png" alt="Boks Musobaqasi">
+    <section class="hero-section">
+  <div class="hero-section__main">
+    <img class="hero-section__image" src="./images/boks.png" alt="Boks Musobaqasi">
     <div class="container">
-      <div class="hero-content">
-        <h1>Parij-2024 yozgi Olimpiyada oʻyinlariga yoʻllanma beruvchi musobaqalar yakunlandi.</h1>
-        <p>11 avgust, 2024</p>
+      <div class="hero-section__content">
+        <h1 class="hero-section__title">Parij-2024 yozgi Olimpiyada oʻyinlariga yoʻllanma beruvchi musobaqalar yakunlandi.</h1>
+        <p class="hero-section__date">11 avgust, 2024</p>
       </div>
-      <div class="img-flex">
+      <div class="hero-section__navigation">
         <img src="./images/orqaga.png" alt="Oldingi">
-        <img src="../images/ortada.png" alt="Oldingi">
+        <img src="../images/ortada.png" alt="Hozirgi">
         <img src="./images/oldinda.png" alt="Keyingi">
       </div>
     </div>
   </div>
 
-  <div class="finsh">
+  <div class="hero-info">
     <div class="container">
-      <div class="finsh-content">
-        <div class="icon">
-          <img src="./assets/icons/hujat.svg" alt="">
+      <div class="hero-info__content">
+        <div class="hero-info__category">
+          <i class="i-hujatlar"></i>
           <span>Tadbirlar</span>
         </div>
-        <div class="diskrafshin"></div>
-        <div class="date">
-          <span><img src="./assets/icons/vaqt.svg" alt=""></span>
+        <div class="hero-info__divider"></div>
+        <div class="hero-info__date">
+          <i class="i-calendar"></i>
           <span>25.09.2024</span>
         </div>
-        <p>O'zbekiston boks federatsiyasining navbatdagi hisobot-saylov konferensiyasida mamlakatimiz boksining yangi rejalari belgilandi</p>
-        <div class="arrows">
-          <button class="arrow-btn">
-            <i class="i-birinchi"></i>
+        <p class="hero-info__description">O'zbekiston boks federatsiyasining navbatdagi hisobot-saylov konferensiyasida mamlakatimiz boksining yangi rejalari belgilandi</p>
+        <div class="hero-info__arrows">
+          <button class="hero-info__arrow-btn" aria-label="Oldingi">
+            <i class="i-forward"></i>
           </button>
-          <button class="arrow-btn">
-            <i class="i-birinchi i-ikkimchi"></i>
+          <button class="hero-info__arrow-btn" aria-label="Keyingi">
+            <i class="i-backward"></i>
           </button>
         </div>
       </div>
     </div>
   </div>
 </section>
-
-    <section class="news-section">
+    <section class="news">
   <div class="container">
-    <h2 class="section-title">Yangiliklar</h2>
+    <h2 class="news__title">Yangiliklar</h2>
 
-    <div class="news-grid">
+    <div class="news__grid">
       <article class="news-card">
-        <div class="card-media">
+        <div class="news-card__media">
           <img src="../images/kamar.png" alt="news image">
         </div>
-        <div class="card-body">
-          <h3 class="card-title line-clamp-2 no-tooltip">O'zbekiston boks federatsiyasi World Boxing tashkilotiga a'zo bo'l...</h3>
-          <p class="card-excerpt line-clamp-2 no-tooltip">O'zbekiston boks federatsiyasi IBA'ni tark etib, yangi tuzilgan World Boxing tashkilot...</p>
-          <div class="card-meta">
-            <span class="meta-item"><i class="i-soat"></i>  4.11.2024</span>
+        <div class="news-card__body">
+          <h3 class="news-card__title line-clamp-2 no-tooltip">O'zbekiston boks federatsiyasi World Boxing tashkilotiga a'zo bo'l...</h3>
+          <p class="news-card__excerpt line-clamp-2 no-tooltip">O'zbekiston boks federatsiyasi IBA'ni tark etib, yangi tuzilgan World Boxing tashkilot...</p>
+          <div class="news-card__meta">
+            <span class="news-card__meta-item"><i class="i-hour"></i>  4.11.2024</span>
             <div>/</div>
-            <span class="meta-item"><i class="i-eye"></i>124</span>
+            <span class="news-card__meta-item"><i class="i-eye"></i>124</span>
           </div>
         </div>
       </article>
 
       <article class="news-card">
-        <div class="card-media">
+        <div class="news-card__media">
           <img src="../images/hokim.png" alt="news image">
         </div>
-        <div class="card-body">
-          <h3 class="card-title line-clamp-2 no-tooltip">O'zbekiston boks federatsiyasi rahbariyatida o'zgarish ro'y berdi</h3>
-          <p class="card-excerpt line-clamp-2 no-tooltip">Bugun, 2 fevral kuni Milliy olimpiya qo'mitasida O'zbekiston boks federatsiyasi...</p>
-          <div class="card-meta">
-            <span class="meta-item"><i class="i-soat"></i> 2.11.2024</span>
+        <div class="news-card__body">
+          <h3 class="news-card__title line-clamp-2 no-tooltip">O'zbekiston boks federatsiyasi rahbariyatida o'zgarish ro'y berdi</h3>
+          <p class="news-card__excerpt line-clamp-2 no-tooltip">Bugun, 2 fevral kuni Milliy olimpiya qo'mitasida O'zbekiston boks federatsiyasi...</p>
+          <div class="news-card__meta">
+            <span class="news-card__meta-item"><i class="i-hour"></i> 2.11.2024</span>
             <div>/</div>
-            <span class="meta-item"><i class="i-eye"></i> 87</span>
+            <span class="news-card__meta-item"><i class="i-eye"></i> 87</span>
           </div>
         </div>
       </article>
 
       <article class="news-card">
-        <div class="card-media">
+        <div class="news-card__media">
           <img src="../images/diplom.png" alt="news image">
         </div>
-        <div class="card-body">
-          <h3 class="card-title line-clamp-2 no-tooltip">O'zbekiston boks federatsiyasi Osiyoda tengsiz deb topildi</h3>
-          <p class="card-excerpt line-clamp-2 no-tooltip">Tailandning Bangkok shahrida 15-oktabr kuni Osiyo boks konfederatsiyasining navbatdagi...</p>
-          <div class="card-meta">
-            <span class="meta-item"><i class="i-soat"></i>  2.11.2024</span>
+        <div class="news-card__body">
+          <h3 class="news-card__title line-clamp-2 no-tooltip">O'zbekiston boks federatsiyasi Osiyoda tengsiz deb topildi</h3>
+          <p class="news-card__excerpt line-clamp-2 no-tooltip">Tailandning Bangkok shahrida 15-oktabr kuni Osiyo boks konfederatsiyasining navbatdagi...</p>
+          <div class="news-card__meta">
+            <span class="news-card__meta-item"><i class="i-hour"></i>  2.11.2024</span>
             <div>/</div>
-            <span class="meta-item"><i class="i-eye"></i> 111</span>
+            <span class="news-card__meta-item"><i class="i-eye"></i> 111</span>
           </div>
         </div>
       </article>
 
       <article class="news-card">
-        <div class="card-media">
+        <div class="news-card__media">
           <img src="../images/kafrensiya.png" alt="news image">
         </div>
-        <div class="card-body">
-          <h3 class="card-title line-clamp-2 no-tooltip">O'zbekiston boks federatsiyasining navbatdagi hisobot yig'ilishi</h3>
-          <p class="card-excerpt">Bugun O'zbekiston Milliy Olimpiya qo'mitasida O'zbekiston boks federatsiyasi...</p>
-          <div class="card-meta">
-            <span class="meta-item"><i class="i-soat"></i>  2.11.2024</span>
+        <div class="news-card__body">
+          <h3 class="news-card__title line-clamp-2 no-tooltip">O'zbekiston boks federatsiyasining navbatdagi hisobot yig'ilishi</h3>
+          <p class="news-card__excerpt">Bugun O'zbekiston Milliy Olimpiya qo'mitasida O'zbekiston boks federatsiyasi...</p>
+          <div class="news-card__meta">
+            <span class="news-card__meta-item"><i class="i-hour"></i>  2.11.2024</span>
             <div>/</div>
-            <span class="meta-item"><i class="i-eye"></i> 98</span>
+            <span class="news-card__meta-item"><i class="i-eye"></i> 98</span>
           </div>
         </div>
       </article>
     </div>
   </div>
 </section>
-
-    <section class="federation-section">
+    <section class="federation">
   <div class="container">
-    <div class="fed-wrapper">
-      <div class="fed-info">
-        <span class="fed-badge">O'zbekiston Boks Federatsiyasi</span>
+    <div class="federation__wrapper">
 
-        <h2 class="fed-title">Boks Federatsiyasi haqida</h2>
+      <div class="federation__info">
+        <span class="federation__badge">O'zbekiston Boks Federatsiyasi</span>
 
-        <p class="fed-text">
-          O‘zbekistonidagi havaskor olimpiy boks bo‘yicha boshqaruv organi
+        <h2 class="federation__title">Boks Federatsiyasi haqida</h2>
+
+        <p class="federation__text">
+          O'zbekistonidagi havaskor olimpiy boks bo'yicha boshqaruv organi
           hisoblanadi. 1920-yil 23-martda tashkil etilgan. Federatsiya
           1992-yilda SSSR parchalan­ganidan keyin qayta tashkil etilgan.
         </p>
-        <p class="fed-text2">
-          Bosh ofis Toshkent shahrida joylashgan. O‘zbekiston boks federatsiyasi
-          O‘zbekiston Respublikasi Milliy olimpiya qo‘mitasiga a’zo federatsiya
+        
+        <p class="federation__text federation__text--extended">
+          Bosh ofis Toshkent shahrida joylashgan. O'zbekiston boks federatsiyasi
+          O'zbekiston Respublikasi Milliy olimpiya qo'mitasiga a'zo federatsiya
           hisoblanadi. Xalqaro boks as­sotsiatsiyasi (AIBA) va Osiyo boks
-          kengashi (ASBC) a’zosi.
+          kengashi (ASBC) a'zosi.
         </p>
 
-        <div class="fed-stats">
-          <div class="stat-card">
-            <span class="stat-icon"
-              ><img src="../images/red.svg" alt=""
-            /></span>
-            <h3>1992-yil</h3>
-            <p>Tashkiltopgan</p>
+        <div class="federation__stats">
+          <div class="federation-stat">
+            <span class="federation-stat__icon">
+              <img src="../images/red.svg" alt="Tashkil topgan yil" />
+            </span>
+            <h3 class="federation-stat__value">1992-yil</h3>
+            <p class="federation-stat__label">Tashkiltopgan</p>
           </div>
 
-          <div class="stat-card">
-            <span class="stat-icon"
-              ><img src="../images/medal.svg" alt=""
-            /></span>
-            <h3>14</h3>
-            <p>Olimpiya medallari</p>
+          <div class="federation-stat">
+            <span class="federation-stat__icon">
+              <img src="../images/medal.svg" alt="Olimpiya medallari" />
+            </span>
+            <h3 class="federation-stat__value">14</h3>
+            <p class="federation-stat__label">Olimpiya medallari</p>
           </div>
 
-          <div class="stat-card">
-            <span class="stat-icon"
-              ><img src="../images/sovrun.svg" alt=""
-            /></span>
-            <h3>5+</h3>
-            <p>Jahon chempionlar</p>
+          <div class="federation-stat">
+            <span class="federation-stat__icon">
+              <img src="../images/sovrun.svg" alt="Jahon chempionlar" />
+            </span>
+            <h3 class="federation-stat__value">5+</h3>
+            <p class="federation-stat__label">Jahon chempionlar</p>
           </div>
 
-          <div class="stat-card">
-            <span class="stat-icon"
-              ><img src="../images/qolqob.svg" alt=""
-            /></span>
-            <h3>10+</h3>
-            <p>Mashhur sportchilar</p>
+          <div class="federation-stat">
+            <span class="federation-stat__icon">
+              <img src="../images/qolqob.svg" alt="Mashhur sportchilar" />
+            </span>
+            <h3 class="federation-stat__value">10+</h3>
+            <p class="federation-stat__label">Mashhur sportchilar</p>
           </div>
 
-          <div class="stat-card">
-            <span class="stat-icon"
-              ><img src="../images/nishon.png" alt=""
-            /></span>
-            <h3>50+</h3>
-            <p>Osiyo medallari</p>
+          <div class="federation-stat">
+            <span class="federation-stat__icon">
+              <img src="../images/nishon.png" alt="Osiyo medallari" />
+            </span>
+            <h3 class="federation-stat__value">50+</h3>
+            <p class="federation-stat__label">Osiyo medallari</p>
           </div>
 
-          <div class="stat-card">
-            <span class="stat-icon"
-              ><img src="../images/odam.png" alt=""
-            /></span>
-            <h3>20+</h3>
-            <p>Yoshlar medallari</p>
+          <div class="federation-stat">
+            <span class="federation-stat__icon">
+              <img src="../images/odam.png" alt="Yoshlar medallari" />
+            </span>
+            <h3 class="federation-stat__value">20+</h3>
+            <p class="federation-stat__label">Yoshlar medallari</p>
           </div>
         </div>
       </div>
 
-      <div class="fed-profile">
-        <img src="../images/rayis.png" alt="leader" />
+      <div class="federation__profile">
+        <img 
+          class="federation__profile-image" 
+          src="../images/rayis.png" 
+          alt="Ochiliboy Ramatov Jumaniyozovich" 
+        />
 
-        <div class="profile">
-          <h3 class="profile-name">Ochiliboy Ramatov Jumaniyozovich</h3>
-          <p class="profile-role">Boks Federatsiyasi Raisi</p>
+        <div class="federation__profile-content">
+          <h3 class="federation__profile-name">Ochiliboy Ramatov Jumaniyozovich</h3>
+          <p class="federation__profile-role">Boks Federatsiyasi Raisi</p>
 
-          <button class="profile-btn">Murojaat yuborish</button>
+          <button class="federation__profile-btn">Murojaat yuborish</button>
         </div>
       </div>
+
     </div>
   </div>
 </section>
-
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
-<section class="news-small-section">
+
+<section class="gallery">
   <div class="container">
   
-    <div class="news-small-grid">
+    <div class="gallery__grid">
     
-      <div class="skrol">
-        <h2 class="popular">Fotogalareya</h2>
-    <div class="flex-cart">
-  <div>
-    <div class="news-small-card">
-        <div class="card-thumb">
-          <img src="../images/yeglish.png" alt="" />
-          <span class="thumb-icon"
-            ><i class="i-suratlar"></i></span>
+      <div class="gallery__section">
+        <h2 class="gallery__title">Fotogalareya</h2>
+        
+        <div class="gallery__cards">
+          <div class="gallery__card-wrapper">
+            <div class="gallery-card">
+              <div class="gallery-card__image">
+                <img src="../images/yeglish.png" alt="Fotogalareya" />
+                <span class="gallery-card__icon gallery-card__icon--photo">
+                  <i class="i-picture"></i>
+                </span>
+              </div>
+
+              <h3 class="gallery-card__title">
+                O'zbekiston boks federatsiyasi IBA'ni tark etib, Boxing tashkilotiga
+                a'zoro yig`inida...
+              </h3>
+
+              <div class="gallery-card__meta">
+                <span class="gallery-card__meta-item">
+                  <i class="i-hour"></i> 3.10.2024
+                </span>
+                <div>/</div>
+                <span class="gallery-card__meta-item">
+                  <i class="i-eye"></i> 120
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery__card-wrapper">
+            <div class="gallery-card">
+              <div class="gallery-card__image">
+                <img src="../images/diplom.png" alt="Fotogalareya" />
+                <span class="gallery-card__icon gallery-card__icon--photo">
+                  <i class="i-picture"></i>
+                </span>
+              </div>
+              
+              <h3 class="gallery-card__title">
+                O'zbekiston boks federatsiyasi medallar jamg'arish bo'yicha Osiyoda...
+              </h3>
+              
+              <div class="gallery-card__meta">
+                <span class="gallery-card__meta-item">
+                  <i class="i-hour"></i>25.09.2024
+                </span>
+                <div>/</div>
+                <span class="gallery-card__meta-item">
+                  <i class="i-eye"></i> 40
+                </span>
+              </div>
+            </div>
+          </div>
         </div>
 
-        <h3 class="card-title">
-          O‘zbekiston boks federatsiyasi IBA’ni tark etib, Boxing tashkilotiga
-          a‘zoro yig`inida...
-        </h3>
-
-        <div class="card-meta">
-          <span class="meta-item"
-            ><i class="i-soat"></i> 3.10.2024</span
-          >
-          <div>/</div>
-          <span class="meta-item"><i class="i-eye"></i> 120</span
-          >
-        </div>
-      </div>
-  </div>
-  <div>
-      <div class="news-small-card">
-        <div class="card-thumb">
-          <img src="../images/diplom.png" alt="" />
-          <span class="thumb-icon"
-            ><i class="i-suratlar"></i></span>
-        </div>
-        <h3 class="card-title">
-          O'zbekiston boks federatsiyasi medallar jamg'arish bo'yicha Osiyoda...
-        </h3>
-        <div class="card-meta">
-          <span class="meta-item"
-            ><i class="i-soat"></i>25.09.2024</span>
-          <div>/</div>
-          <span class="meta-item"
-            ><i class="i-eye"></i> 40</span>
-        </div>
-      </div>
-  </div>
-  </div>
-  <div class="btn-skrol">
-    <button><i class="i-birinchi"></i></button>
-    <button><i class="i-ikkimchi"></i></button>
-  </div>
-  </div>
-
-
-  <div class="skrol2">
-    <h2 class="popular">Videogalareya</h2>
-  <div class="flex-cart2">
-  <div>
-      <div class="news-small-card">
-        <div class="card-thumb">
-          <img src="../images/sport.png" alt="" />
-          <span class="thumb-icon"
-            ><i class="i-vidyolarga"></i></span>
-        </div>
-
-        <h3 class="card-title">
-          “U o‘zini yaxshi his qilmoqda”. O‘zbekiston boks federatsiyasi —
-          To‘l...
-        </h3>
-
-        <div class="card-meta">
-          <span class="meta-item"
-            ><i class="i-soat"></i> 1.10.2024</span
-          >
-          <div>/</div>
-          <span class="meta-item"
-            ><i class="i-eye"></i> 40</span
-          >
+        <div class="gallery__controls">
+          <button class="gallery__control-btn" aria-label="Oldingi">
+            <i class="i-forward"></i>
+          </button>
+          <button class="gallery__control-btn" aria-label="Keyingi">
+            <i class="i-backward"></i>
+          </button>
         </div>
       </div>
-  </div>
 
-   <div>
-    <div class="news-small-card">
-        <div class="card-thumb">
-          <img src="../images/nutq.png" alt="" />
-          <span class="thumb-icon"
-            ><i class="i-vidyolarga"></i></span>
+
+      <div class="gallery__section">
+        <h2 class="gallery__title">Videogalareya</h2>
+        
+        <div class="gallery__cards">
+          <div class="gallery__card-wrapper">
+            <div class="gallery-card">
+              <div class="gallery-card__image">
+                <img src="../images/sport.png" alt="Videogalareya" />
+                <span class="gallery-card__icon gallery-card__icon--video">
+                  <i class="i-video"></i>
+                </span>
+              </div>
+
+              <h3 class="gallery-card__title">
+                "U o'zini yaxshi his qilmoqda". O'zbekiston boks federatsiyasi —
+                To'l...
+              </h3>
+
+              <div class="gallery-card__meta">
+                <span class="gallery-card__meta-item">
+                  <i class="i-hour"></i> 1.10.2024
+                </span>
+                <div>/</div>
+                <span class="gallery-card__meta-item">
+                  <i class="i-eye"></i> 40
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery__card-wrapper">
+            <div class="gallery-card">
+              <div class="gallery-card__image">
+                <img src="../images/nutq.png" alt="Videogalareya" />
+                <span class="gallery-card__icon gallery-card__icon--video">
+                  <i class="i-video"></i>
+                </span>
+              </div>
+
+              <h3 class="gallery-card__title">
+                O'zbekiston boks federatsiyasining Farg'ona va Buxoro bo'limlari
+                rahbarla...
+              </h3>
+
+              <div class="gallery-card__meta">
+                <span class="gallery-card__meta-item">
+                  <i class="i-hour"></i>4.10.2024
+                </span>
+                <div>/</div>
+                <span class="gallery-card__meta-item">
+                  <i class="i-eye"></i> 155
+                </span>
+              </div>
+            </div>
+          </div>
         </div>
 
-        <h3 class="card-title">
-          O‘zbekiston boks federatsiyasining Farg‘ona va Buxoro bo‘limlari
-          rahbarla...
-        </h3>
-
-        <div class="card-meta">
-          <span class="meta-item"
-            ><i class="i-soat"></i>4.10.2024</span
-          >
-          <div>/</div>
-          <span class="meta-item"
-            ><i class="i-eye"></i> 155</span
-          >
+        <div class="gallery__controls">
+          <button class="gallery__control-btn" aria-label="Oldingi">
+            <i class="i-forward"></i>
+          </button>
+          <button class="gallery__control-btn" aria-label="Keyingi">
+            <i class="i-backward"></i>
+          </button>
         </div>
       </div>
-  </div>
-  </div>
-  <div class="btn-skrol">
-    <button><i class="i-birinchi"></i></button>
-    <button><i class="i-ikkimchi"></i></button>
-  </div>
-  </div>
 
-
+    </div>
+  </div>
 </section>
-
-
- 
-
-
-  
     <link rel="stylesheet" href="owlcarousel/owl.carousel.min.css" />
 <link rel="stylesheet" href="owlcarousel/owl.theme.default.min.css" />
 <section>
@@ -439,50 +516,92 @@
     </div>
 </section>
     <footer class="footer">
-    
     <div class="container">
         
-        <div class="main">
-        <div class="footer-logo">
-            <img src="../images/footerlogo.png" alt="">
-            <p>Ushbu sayt materiallaridan foydalanganda, <br> saytga havola qilish shart.</p>
-        </div>
-        <div class="footer-contacts">
-            <div class="footer-phonr">
-            <p class="email">Email:</p>
-            <p><i class="i-pchtared"></i>box@federation.uz</p>
-        </div>
-        <div class="footer-phonr-2">
-            <p class="telifon">Telefon raqam:</p>
-            <p><i class="i-map"></i>+998 71 120 45 45</p>
-        </div>
-        </div>
-        <div class="footer-info">
-            <div class="footer-dress">
-                <p class="manzil">Manzil:</p>
-                <p><img src="../images/redlokation.svg" alt="">Beshyog’och ko‘chasi 12, Toshkent</p>
+        <div class="footer__main">
+            
+            <div class="footer__logo">
+                <img src="../images/footerlogo.png" alt="O'zbekiston Boks Federatsiyasi">
+                <p class="footer__logo-text">
+                    Ushbu sayt materiallaridan <br> foydalanganda, saytga havola qilish shart.
+                </p>
             </div>
-            <div class="footer-scial">
-                <p class="ijtimoyiy">Ijtimoiy tarmoqlar:</p>
-                <div class="icon-flex">
-                    <i class="i-insta"></i>
-                    <i class="i-telegram"></i>
-                    <i class="i-facebook"></i>
-                    <i class="i-yutube"></i>
+            
+            <div class="footer__contacts">
+                <div class="footer__contact-group">
+                    <p class="footer__contact-label">Email:</p>
+                    <a href="mailto:box@federation.uz" class="footer__contact-link">
+                        <i class="i-emel"></i>
+                        box@federation.uz
+                    </a>
+                </div>
+                
+                <div class="footer__contact-group">
+                    <p class="footer__contact-label">Telefon raqam:</p>
+                    <a href="tel:+998711204545" class="footer__contact-link">
+                        <i class="i-phone"></i>
+                        +998 71 120 45 45
+                    </a>
                 </div>
             </div>
+            
+            <div class="footer__info">
+                <div class="footer__info-group">
+                    <p class="footer__info-label">Manzil:</p>
+                    <p class="footer__info-text">
+                        <i class="i-lacatic"></i>
+                        Beshyog'och ko'chasi 12, Toshkent
+                    </p>
+                </div>
+                
+                <div class="footer__info-group">
+                    <p class="footer__info-label">Ijtimoiy tarmoqlar:</p>
+                    <div class="footer__socials">
+                        <a href="#" class="footer__social-link" aria-label="Instagram">
+                            <i class="i-intagram"></i>
+                        </a>
+                        <a href="#" class="footer__social-link" aria-label="Telegram">
+                            <i class="i-teligram"></i>
+                        </a>
+                        <a href="#" class="footer__social-link" aria-label="Facebook">
+                            <i class="i-facebooke"></i>
+                        </a>
+                        <a href="#" class="footer__social-link" aria-label="YouTube">
+                            <i class="i-yutube"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer__map">
+                <div class="footer__map-wrapper">
+                    <iframe 
+                        src="https://yandex.uz/map-widget/v1/?ll=69.242488%2C41.331494&z=13.18" 
+                        width="318" 
+                        height="124" 
+                        frameborder="0" 
+                        allowfullscreen="true"
+                        title="O'zbekiston Boks Federatsiyasi manzili"
+                    ></iframe>
+                </div>
+            </div>
+            
         </div>
-        <div>
-           <div style="position:relative;overflow:hidden;">
-            <iframe src="https://yandex.uz/map-widget/v1/?ll=69.242488%2C41.331494&z=13.18" width="318" height="124" frameborder="1" allowfullscreen="true" style="border-radius: 12px;" style="position:relative;"></iframe>
+        
+        <div class="footer__divider">
+            <div class="footer__divider-line"></div>
         </div>
+        
+        <div class="footer__bottom">
+            <p class="footer__copyright">
+                © O'zbekiston Boks Federatsiyasi. Barcha huquqlar himoyalangan
+            </p>
+            <a href="#" class="footer__creator">
+                Sayt yaratuvchisi: 
+                <img src="../images/proend.svg" alt="ProEnd">
+            </a>
         </div>
-        </div>
-        <div class="line"><div class="unline"></div></div>
-        <div class="flex-footer">
-           <a href="">© O‘zbekiston Boks Federatsiyasi. Barcha huquqlar himoyalangan</a>
-           <a href="">Sayt yaratuvchisi: <img src="../images/proend.svg" alt=""></a>
-        </div>
+        
     </div>
 </footer>
 

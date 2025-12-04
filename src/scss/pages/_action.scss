@@ -1,144 +1,315 @@
-.news-small-section {
+$color-title: #081e3a;
+$color-text-primary: #0b2540;
+$color-text-secondary: #3d4b5d;
+$color-divider: #aeb8c9;
+$color-accent: #3577db;
+$color-video: #eb3338;
+$color-white: #ffffff;
+$color-hover: #aeb8c9;
+
+$breakpoint-mobile: 640px;
+$breakpoint-tablet: 768px;
+$breakpoint-laptop: 1024px;
+$breakpoint-desktop: 1200px;
+
+@mixin respond-to($breakpoint) {
+  @media (max-width: $breakpoint) {
+    @content;
+  }
+}
+
+.gallery {
   margin-top: 30px;
   margin-bottom: 100px;
-}
 
-i {
-  color: #3577DB;
-  font-size: 20px;
-}
-.news-small-grid {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-}
-.flex-cart {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 16px;
-}
+  @include respond-to($breakpoint-tablet) {
+    margin-top: 20px;
+    margin-bottom: 60px;
+  }
 
-.skrol {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  gap: 16px;
-}
+  @include respond-to($breakpoint-mobile) {
+    margin-top: 15px;
+    margin-bottom: 40px;
+  }
 
-.skrol2 {
-  display: flex;
-  justify-content: center;
-  flex-direction: column;
-  gap: 16px;
-}
+  .container {
+    max-width: 1395px;
+    margin: 0 auto;
 
-.popular {
-  font-size: 32px;
-  color: #081E3A;
-  font-weight: 600;
-  margin-bottom: 8px;
-}
+    @include respond-to($breakpoint-tablet) {
+      padding: 0 16px;
+    }
 
-.btn-skrol {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-  button {
+    @include respond-to($breakpoint-mobile) {
+      padding: 0 12px;
+    }
+  }
+
+  &__grid {
+    display: flex;
+    align-items: flex-start;
+
+    @include respond-to($breakpoint-laptop) {
+      flex-direction: column;
+      gap: 40px;
+    }
+
+    @include respond-to($breakpoint-mobile) {
+      gap: 30px;
+    }
+  }
+
+  &__section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 16px;
+    flex: 1;
+
+    @include respond-to($breakpoint-mobile) {
+      gap: 12px;
+    }
+  }
+
+  &__title {
+    font-size: 32px;
+    color: $color-title;
+    font-weight: 600;
+    margin-bottom: 8px;
+
+    @include respond-to($breakpoint-tablet) {
+      font-size: 28px;
+      margin-bottom: 6px;
+    }
+
+    @include respond-to($breakpoint-mobile) {
+      font-size: 24px;
+      margin-bottom: 4px;
+    }
+  }
+
+  &__cards {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+
+    @include respond-to($breakpoint-tablet) {
+      gap: 12px;
+    }
+
+    @include respond-to($breakpoint-mobile) {
+      flex-direction: column;
+      width: 100%;
+    }
+  }
+
+  &__card-wrapper {
+    @include respond-to($breakpoint-mobile) {
+      width: 100%;
+    }
+  }
+
+  &__controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 8px;
+
+    @include respond-to($breakpoint-mobile) {
+      gap: 10px;
+      margin-top: 4px;
+    }
+  }
+
+  &__control-btn {
     width: 42px;
     aspect-ratio: 1/1;
     border-radius: 10px;
-    background-color: white;
-    transition: 0.5s;
+    background-color: $color-white;
+    transition: all 0.3s ease;
     border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    @include respond-to($breakpoint-mobile) {
+      width: 38px;
+      border-radius: 8px;
+    }
+
     &:hover {
-      background-color: #aeb8c9;
+      background-color: $color-hover;
+      transform: translateY(-1px);
+    }
+
+    &:active {
+      transform: translateY(0);
+    }
+
+    i {
+      color: $color-accent;
     }
   }
 }
 
-.flex-cart2 {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 16px;
-}
-.news-small-card {
+.gallery-card {
   width: 318px;
-  background: #ffffff;
+  background: $color-white;
   border-radius: 14px;
   overflow: hidden;
   padding-bottom: 16px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
 
-  .card-thumb {
+  @include respond-to($breakpoint-tablet) {
+    width: 100%;
+    max-width: 318px;
+  }
+
+  @include respond-to($breakpoint-mobile) {
+    width: 100%;
+    max-width: 100%;
+    border-radius: 12px;
+    padding-bottom: 14px;
+  }
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+
+  &__image {
     position: relative;
     height: 180px;
     overflow: hidden;
+
+    @include respond-to($breakpoint-mobile) {
+      height: 200px;
+    }
 
     img {
       width: 100%;
       height: 100%;
       object-fit: cover;
       display: block;
+      transition: transform 0.3s ease;
     }
 
-    .thumb-icon {
-      position: absolute;
-      top: 15px;
-      left: 12px;
-      border-radius: 8px;
-    }
-
-    .i-suratlar {
-      background-color: #3577DB;
-      padding: 8px;
-      border-radius: 8px;
-    }
-
-    .i-vidyolarga {
-      background-color: #EB3338;
-      padding: 8px;
-      border-radius: 8px;
-      color: #ffffff;
+    &:hover img {
+      transform: scale(1.05);
     }
   }
 
-  .card-title {
+  &__icon {
+    position: absolute;
+    top: 15px;
+    left: 12px;
+    border-radius: 8px;
+
+    @include respond-to($breakpoint-mobile) {
+      top: 12px;
+      left: 10px;
+    }
+
+    i {
+      padding: 8px;
+      border-radius: 8px;
+      color: $color-white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      @include respond-to($breakpoint-mobile) {
+        padding: 6px;
+        border-radius: 6px;
+      }
+    }
+
+    &--photo i {
+      background-color: $color-accent;
+    }
+
+    &--video i {
+      background-color: $color-video;
+    }
+  }
+
+  &__title {
     font-size: 15px;
     font-weight: 700;
-    color: #0b2540;
+    color: $color-text-primary;
     padding: 12px 14px 0;
     line-height: 1.4;
     min-height: 48px;
     margin-bottom: 20px;
-
     -webkit-box-orient: vertical;
     overflow: hidden;
+
+    @include respond-to($breakpoint-tablet) {
+      font-size: 14px;
+      padding: 10px 12px 0;
+      margin-bottom: 16px;
+      min-height: 44px;
+    }
+
+    @include respond-to($breakpoint-mobile) {
+      font-size: 14px;
+      padding: 10px 12px 0;
+      margin-bottom: 14px;
+      min-height: auto;
+      line-height: 1.5;
+    }
   }
 
-  .card-meta {
+  &__meta {
     padding: 10px 14px 0;
     display: flex;
     align-items: center;
     gap: 12px;
 
+    @include respond-to($breakpoint-tablet) {
+      padding: 8px 12px 0;
+      gap: 10px;
+    }
+
+    @include respond-to($breakpoint-mobile) {
+      padding: 8px 12px 0;
+      gap: 8px;
+    }
+
     div {
       font-size: 14px;
       font-weight: 400;
-      color: #aeb8c9;
+      color: $color-divider;
+
+      @include respond-to($breakpoint-mobile) {
+        font-size: 13px;
+      }
     }
-    .meta-item {
-      font-size: 17px;
-      display: flex;
-      font-weight: 400;
-      gap: 6px;
-      align-items: center;
-      color: #3d4b5d;
+  }
+
+  &__meta-item {
+    font-size: 17px;
+    display: flex;
+    font-weight: 400;
+    gap: 6px;
+    align-items: center;
+    color: $color-text-secondary;
+
+    @include respond-to($breakpoint-tablet) {
+      font-size: 16px;
+      gap: 5px;
+    }
+
+    @include respond-to($breakpoint-mobile) {
+      font-size: 14px;
+      gap: 4px;
+    }
+
+    i {
+      color: $color-accent;
     }
   }
 }
-
-
-
-

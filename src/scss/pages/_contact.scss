@@ -1,142 +1,372 @@
-.federation-section {
-  padding: 40px 0;
+$color-title: #081e3a;
+$color-text-primary: #3d4b5d;
+$color-badge: #697d9f;
+$color-bg-light: #e2e8f2;
+$color-white: #ffffff;
+$color-button: #e63946;
+$color-button-hover: #d62828;
+
+$breakpoint-mobile: 600px;
+$breakpoint-tablet: 768px;
+$breakpoint-laptop: 992px;
+$breakpoint-desktop: 1024px;
+$breakpoint-large: 1200px;
+
+@mixin respond-to($breakpoint) {
+  @media (max-width: $breakpoint) {
+    @content;
+  }
+}
+
+.federation {
+  padding: 10px 0;
   border-radius: 12px;
-}
 
-.fed-wrapper {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 16px;
-  margin-bottom: 100px;
-
-  @media (max-width: 992px) {
-    flex-direction: column;
-  }
-}
-
-
-.fed-badge {
-  background: #E2E8F2;
-  padding: 6px 10px;
-  color: #697D9F;
-  font-size: 16px;
-  border-radius: 8px;
-  display: inline-block;
-  font-weight: 400;
-  margin-bottom: 16px;
-}
-
-.fed-title {
-  font-size: 24px;
-  color:#081E3A;
-  font-weight: 600;
-  margin-bottom: 12px;
-}
-
-.fed-text {
-  margin-top: 12px;
-  color: #3d4b5d;
-  font-size: 16px;
-  font-weight: 400;
-  line-height: 1.6;
-  margin-bottom: 14px;
-}
-.fed-text2 {
-  margin-top: 12px;
-  color: #3d4b5d;
-  font-size: 16px;
-  font-weight: 400;
-  line-height: 1.6;
-  margin-bottom: 53px;
-}
-
-.fed-stats {
-  display: grid;
-  grid-template-columns: repeat(6, 1fr);
-  gap: 16px;
-  margin-top: 26px;
-
-  @media (max-width: 1024px) {
-    grid-template-columns: repeat(3, 1fr);
-  }
-  @media (max-width: 600px) {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-.stat-card {
-  width: 160px;
-  background: #e2e8f2;
-  border-radius: 12px;
-  padding: 12px;
-  aspect-ratio: 1/1;
-
-  .stat-icon {
-    font-size: 26px;
-    display: block;
-    margin-bottom: 40px;
+  @include respond-to($breakpoint-tablet) {
+    padding: 5px 0;
   }
 
-  h3 {
-    font-size: 18px;
-    color:#081E3A;
-    margin: 0;
-    font-weight: 700;
-    margin-bottom: 4px
+  @include respond-to($breakpoint-mobile) {
+    padding: 2px 0;
   }
 
-  p {
-    margin: 0;
-    font-size: 13px;
-    color: #3D4B5D;
+  .container {
+    max-width: 1395px;
+    margin: 0 auto;
+    padding: 0 20px;
+
+    @include respond-to($breakpoint-tablet) {
+      padding: 0 16px;
+    }
+
+    @include respond-to($breakpoint-mobile) {
+      padding: 0 12px;
+    }
+  }
+
+  &__wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    margin-bottom: 100px;
+
+    @include respond-to($breakpoint-laptop) {
+      flex-direction: column;
+      align-items: center;
+      gap: 40px;
+    }
+
+    @include respond-to($breakpoint-tablet) {
+      margin-bottom: 60px;
+      gap: 30px;
+    }
+
+    @include respond-to($breakpoint-mobile) {
+      margin-bottom: 40px;
+      gap: 24px;
+    }
+  }
+
+  &__info {
+    flex: 1;
+    max-width: 900px;
+
+    @include respond-to($breakpoint-laptop) {
+      max-width: 100%;
+    }
+  }
+
+  &__badge {
+    background: $color-bg-light;
+    padding: 6px 10px;
+    color: $color-badge;
+    font-size: 16px;
+    border-radius: 8px;
+    display: inline-block;
     font-weight: 400;
-  }
-}
+    margin-bottom: 20px;
 
-.fed-profile {
-  width: 300px;
-  background: #ffffff;
-  border-radius: 14px;
+    @include respond-to($breakpoint-tablet) {
+      font-size: 15px;
+      padding: 5px 9px;
+      margin-bottom: 12px;
+    }
 
-  img {
-    width:262px;
-    border-radius: 12px 12px 0 0;
-    margin-bottom: 16px;
-  }
-  .profile {
-    padding: 0 16px;
+    @include respond-to($breakpoint-mobile) {
+      font-size: 14px;
+      padding: 4px 8px;
+      margin-bottom: 10px;
+    }
   }
 
-  .profile-name {
-    font-size: 20px;
+  &__title {
+    font-size: 24px;
+    color: $color-title;
     font-weight: 600;
-    color:#081E3A;
-    margin-bottom: 6px;
+    margin-bottom: 16px;
+
+    @include respond-to($breakpoint-tablet) {
+      font-size: 22px;
+      margin-bottom: 10px;
+    }
+
+    @include respond-to($breakpoint-mobile) {
+      font-size: 20px;
+      margin-bottom: 8px;
+    }
   }
 
-  .profile-role {
+  &__text {
+    margin-top: 12px;
+    color: $color-text-primary;
     font-size: 16px;
     font-weight: 400;
-    color: #3D4B5D;
-    margin-bottom: 16px;
+    line-height: 1.6;
+    margin-bottom: 22px;
+
+    @include respond-to($breakpoint-tablet) {
+      font-size: 15px;
+      margin-top: 10px;
+      margin-bottom: 12px;
+    }
+
+    @include respond-to($breakpoint-mobile) {
+      font-size: 14px;
+      line-height: 1.7;
+      margin-top: 8px;
+      margin-bottom: 10px;
+    }
+
+    &--extended {
+      margin-bottom: 60px;
+
+      @include respond-to($breakpoint-tablet) {
+        margin-bottom: 36px;
+      }
+
+      @include respond-to($breakpoint-mobile) {
+        margin-bottom: 24px;
+      }
+    }
   }
 
-  .profile-btn {
-    width: 161px;
-    background: #e63946;
+  &__stats {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 16px;
+    margin-top: 26px;
+
+    @include respond-to($breakpoint-large) {
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+
+    @include respond-to($breakpoint-tablet) {
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    @include respond-to($breakpoint-mobile) {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-top: 16px;
+    }
+  }
+
+  &__profile {
+    width: 300px;
+    background: $color-white;
+    border-radius: 14px;
+    flex-shrink: 0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+
+    @include respond-to($breakpoint-laptop) {
+      width: 100%;
+      max-width: 400px;
+    }
+
+    @include respond-to($breakpoint-tablet) {
+      max-width: 350px;
+      border-radius: 12px;
+    }
+
+    @include respond-to($breakpoint-mobile) {
+      max-width: 100%;
+    }
+  }
+
+  &__profile-image {
+    width: 100%;
+    border-radius: 14px 14px 0 0;
+    margin-bottom: 16px;
+    display: block;
+
+    @include respond-to($breakpoint-tablet) {
+      border-radius: 12px 12px 0 0;
+      margin-bottom: 14px;
+    }
+
+    @include respond-to($breakpoint-mobile) {
+      margin-bottom: 12px;
+    }
+  }
+
+  &__profile-content {
+    padding: 0 16px 16px;
+
+    @include respond-to($breakpoint-mobile) {
+      padding: 0 14px 14px;
+    }
+  }
+
+  &__profile-name {
+    font-size: 20px;
+    font-weight: 600;
+    color: $color-title;
+    margin: 0 0 6px 0;
+
+    @include respond-to($breakpoint-tablet) {
+      font-size: 18px;
+      margin-bottom: 5px;
+    }
+
+    @include respond-to($breakpoint-mobile) {
+      font-size: 16px;
+      margin-bottom: 4px;
+    }
+  }
+
+  &__profile-role {
+    font-size: 16px;
+    font-weight: 400;
+    color: $color-text-primary;
+    margin: 0 0 8px 0;
+
+    @include respond-to($breakpoint-tablet) {
+      font-size: 15px;
+      margin-bottom: 14px;
+    }
+
+    @include respond-to($breakpoint-mobile) {
+      font-size: 14px;
+      margin-bottom: 12px;
+    }
+  }
+
+  &__profile-btn {
+    width: 100%;
+    max-width: 161px;
+    background: $color-button;
     padding: 10px;
-    color: #FFFFFF;
+    color: $color-white;
     border-radius: 12px;
     border: none;
     cursor: pointer;
     font-size: 15px;
     font-weight: 500;
-    transition: 0.2s;
-    margin-bottom: 16px;
+    transition: all 0.2s ease;
+
+    @include respond-to($breakpoint-tablet) {
+      font-size: 14px;
+      padding: 9px;
+      border-radius: 10px;
+    }
+
+    @include respond-to($breakpoint-mobile) {
+      max-width: 100%;
+      font-size: 14px;
+      padding: 10px;
+    }
 
     &:hover {
-      background: #d62828;
+      background: $color-button-hover;
+      transform: translateY(-1px);
+      box-shadow: 0 2px 8px rgba(230, 57, 70, 0.3);
+    }
+
+    &:active {
+      transform: translateY(0);
+    }
+  }
+}
+
+.federation-stat {
+  width: 100%;
+  max-width: 160px;
+  background: $color-bg-light;
+  border-radius: 12px;
+  padding: 12px;
+  aspect-ratio: 1/1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+  @include respond-to($breakpoint-tablet) {
+    border-radius: 10px;
+    padding: 10px;
+  }
+
+  @include respond-to($breakpoint-mobile) {
+    max-width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+  }
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+
+  &__icon {
+    font-size: 26px;
+    display: block;
+    margin-bottom: 40px;
+
+    @include respond-to($breakpoint-tablet) {
+      margin-bottom: 30px;
+      font-size: 24px;
+    }
+
+    @include respond-to($breakpoint-mobile) {
+      margin-bottom: 20px;
+      font-size: 22px;
+    }
+
+  }
+
+  &__value {
+    font-size: 18px;
+    color: $color-title;
+    margin: 0 0 4px 0;
+    font-weight: 700;
+
+    @include respond-to($breakpoint-tablet) {
+      font-size: 17px;
+      margin-bottom: 3px;
+    }
+
+    @include respond-to($breakpoint-mobile) {
+      font-size: 16px;
+    }
+  }
+
+  &__label {
+    margin: 0;
+    font-size: 13px;
+    color: $color-text-primary;
+    font-weight: 400;
+    line-height: 1.3;
+
+    @include respond-to($breakpoint-tablet) {
+      font-size: 12px;
+    }
+
+    @include respond-to($breakpoint-mobile) {
+      font-size: 12px;
+      line-height: 1.4;
     }
   }
 }
